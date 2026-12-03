@@ -1,0 +1,14 @@
+{
+  "name": "Vinkla · Gestión",
+  "short_name": "Vinkla",
+  "description": "Stock, ventas, presupuestos y mercadillos para un taller de vinilos.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f5fb",
+  "theme_color": "#6d28d9",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

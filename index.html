@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Vinkla · Gestión</title>
+  <meta name="theme-color" content="#6d28d9">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Vinkla">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon.svg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/"><span class="brand-dot"></span>Vinkla</a>
+    <nav class="tabs" id="nav" aria-label="Secciones">
+      <a href="#/" data-route="inicio"><span class="ico">🏠</span><span>Inicio</span></a>
+      <a href="#/stock" data-route="stock"><span class="ico">📦</span><span>Stock</span></a>
+      <a href="#/ventas" data-route="ventas"><span class="ico">💶</span><span>Ventas</span></a>
+      <a href="#/presupuestos" data-route="presupuestos"><span class="ico">📝</span><span>Presupuestos</span></a>
+      <a href="#/mercadillo" data-route="mercadillo"><span class="ico">🎪</span><span>Mercadillo</span></a>
+      <a href="#/ajustes" data-route="ajustes"><span class="ico">⚙️</span><span>Ajustes</span></a>
+    </nav>
+  </header>
+  <main id="view" class="container"></main>
+  <div id="print-area"></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/views/inicio.js"></script>
+  <script src="js/views/stock.js"></script>
+  <script src="js/views/ventas.js"></script>
+  <script src="js/views/presupuestos.js"></script>
+  <script src="js/views/mercadillo.js"></script>
+  <script src="js/views/tpv.js"></script>
+  <script src="js/views/ajustes.js"></script>
+</body>
+</html>
